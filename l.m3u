@@ -170,19 +170,21 @@ http://live.redtraffic.xyz/russian.m3u8
 #EXTM3U
 #EXTINF:-1 tvg-id="3sat.de@SD" group-title="GERMAN",3sat
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ARDalpha.de@SD" group-title="GERMAN",ARD-alpha
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de@SD" group-title="GERMAN",ARD-alpha - Untertitel
+http://192.168.31.28:8090/ard-alpha.ts
 #EXTINF:-1 tvg-id="arte.de@HD" group-title="GERMAN",arte HD
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="DasErste.de@HD" group-title="GERMAN",Das Erste HD
-https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
-#EXTINF:-1 tvg-id="hrfernsehen.de@HD" group-title="GERMAN",hr-fernsehen HD
-https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehen.de@Sud" group-title="GERMAN",BR Fernsehen Süd - Untertitel
+http://192.168.31.28:8090/br.ts
+#EXTINF:-1 tvg-id="DasErste.de@HD" group-title="GERMAN",Das Erste - Untertitel
+http://192.168.31.28:8090/das-erste.ts
+#EXTINF:-1 tvg-id="hrfernsehen.de@HD" group-title="GERMAN",hr-fernsehen - Untertitel
+http://192.168.31.28:8090/hr.ts
 #EXTINF:-1 tvg-id="kabeleins.de@SD" group-title="GERMAN",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="KiKA.de@HD" group-title="GERMAN",KiKA HD
-https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-#EXTINF:-1 group-title="GERMAN",NDR HD - Untertitel
+#EXTINF:-1 tvg-id="KiKA.de@HD" group-title="GERMAN",KiKA - Untertitel
+http://192.168.31.28:8090/kika.ts
+#EXTINF:-1 tvg-id="NDRFernsehen.de@Hamburg" group-title="GERMAN",NDR Hamburg - Untertitel
 http://192.168.31.28:8090/ndr.ts
 #EXTINF:-1 tvg-id="Nitro.de@SD" group-title="GERMAN",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
@@ -198,11 +200,12 @@ https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="VOX.de@SD" group-title="GERMAN",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de@Koln" group-title="GERMAN",WDR Fernsehen - Untertitel
+http://192.168.31.28:8090/wdr.ts
 #EXTINF:-1 tvg-id="ZDF.de@HD" group-title="GERMAN",ZDF HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ZDFinfo.de@SD" group-title="GERMAN",ZDFinfo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ZDFneo.de@SD" group-title="GERMAN",ZDFneo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
-
 
