@@ -169,10 +169,14 @@ http://live.redtraffic.xyz/bigtits.m3u8
 http://live.redtraffic.xyz/russian.m3u8
 #EXTINF:-1 tvg-id="3sat.de@SD" group-title="GERMAN",3sat
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",3sat - Whisper
+http://192.168.31.28:8090/whisper/3sat/index.m3u8
 #EXTINF:-1 tvg-id="ARDalpha.de@SD" group-title="GERMAN",ARD-alpha - Untertitel
 http://192.168.31.28:8090/ard-alpha.ts
 #EXTINF:-1 tvg-id="arte.de@HD" group-title="GERMAN",arte HD
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",arte HD - Whisper
+http://192.168.31.28:8090/whisper/arte/index.m3u8
 #EXTINF:-1 tvg-id="BRFernsehen.de@Sud" group-title="GERMAN",BR Fernsehen Süd - Untertitel
 http://192.168.31.28:8090/br.ts
 #EXTINF:-1 tvg-id="DasErste.de@HD" group-title="GERMAN",Das Erste - Untertitel
@@ -181,34 +185,56 @@ http://192.168.31.28:8090/das-erste.ts
 http://192.168.31.28:8090/hr.ts
 #EXTINF:-1 tvg-id="kabeleins.de@SD" group-title="GERMAN",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",kabel eins - Whisper
+http://192.168.31.28:8090/whisper/kabel-eins/index.m3u8
 #EXTINF:-1 tvg-id="KiKA.de@HD" group-title="GERMAN",KiKA - Untertitel
 http://192.168.31.28:8090/kika.ts
 #EXTINF:-1 tvg-id="NDRFernsehen.de@Hamburg" group-title="GERMAN",NDR Hamburg - Untertitel
 http://192.168.31.28:8090/ndr.ts
 #EXTINF:-1 tvg-id="Nitro.de@SD" group-title="GERMAN",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",Nitro - Whisper
+http://192.168.31.28:8090/whisper/nitro/index.m3u8
 #EXTINF:-1 tvg-id="ntv.de@SD" group-title="GERMAN",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",n-tv - Whisper
+http://192.168.31.28:8090/whisper/ntv/index.m3u8
 #EXTINF:-1 tvg-id="ProSieben.de@SD" group-title="GERMAN",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",ProSieben - Whisper
+http://192.168.31.28:8090/whisper/prosieben/index.m3u8
 #EXTINF:-1 tvg-id="RTL.de@SD" group-title="GERMAN",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",RTL - Whisper
+http://192.168.31.28:8090/whisper/rtl/index.m3u8
 #EXTINF:-1 tvg-id="SAT1Gold.de@SD" group-title="GERMAN",SAT.1 Gold
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",SAT.1 Gold - Whisper
+http://192.168.31.28:8090/whisper/sat1-gold/index.m3u8
 #EXTINF:-1 tvg-id="sixx.de@SD" group-title="GERMAN",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",sixx - Whisper
+http://192.168.31.28:8090/whisper/sixx/index.m3u8
 #EXTINF:-1 tvg-id="VOX.de@SD" group-title="GERMAN",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",VOX - Whisper
+http://192.168.31.28:8090/whisper/vox/index.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de@Koln" group-title="GERMAN",WDR Fernsehen - Untertitel
 http://192.168.31.28:8090/wdr.ts
 #EXTINF:-1 tvg-id="ZDF.de@HD" group-title="GERMAN",ZDF HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",ZDF HD - Whisper
+http://192.168.31.28:8090/whisper/zdf/index.m3u8
 #EXTINF:-1 group-title="GERMAN",ZDF - Whisper (experimental)
 http://192.168.31.28:8091/zdf.m3u8
 #EXTINF:-1 tvg-id="ZDFinfo.de@SD" group-title="GERMAN",ZDFinfo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",ZDFinfo - Whisper
+http://192.168.31.28:8090/whisper/zdfinfo/index.m3u8
 #EXTINF:-1 tvg-id="ZDFneo.de@SD" group-title="GERMAN",ZDFneo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",ZDFneo - Whisper
+http://192.168.31.28:8090/whisper/zdfneo/index.m3u8
 
 #EXTINF:-1 group-title="AMERICAN",Entertainment Tonight
 https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
