@@ -201,6 +201,8 @@ https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Nitro.de@SD" group-title="GERMAN",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
+#EXTINF:-1 group-title="GERMAN",NDR HD - Untertitel
+http://192.168.31.28:8090/ndr.ts
 #EXTINF:-1 group-title="AMERICAN",Entertainment Tonight
 https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 #EXTINF:-1 group-title="AMERICAN",LiveNOW from FOX
