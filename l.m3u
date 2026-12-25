@@ -249,31 +249,29 @@ https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8
 http://90.183.52.46:4000/play/a06v/index.m3u8
 #EXTINF:-1 group-title="GERMAN",Comedy Central
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
-#EXTINF:-1 group-title="AMERICAN",NBC News NOW
-https://d1bl6tskrpq9ze.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_lgchannels-cdp-springserve/8a976895-2a97-4d38-af18-fda50030c45b/4.m3u8
+#EXTINF:-1 group-title="AMERICAN",ABC News Live (HD)
+https://abcnews-streams.akamaized.net/hls/live/2023567/abcnewshudson8/master_4000.m3u8
+#EXTINF:-1 group-title="AMERICAN",Entertainment Tonight
+https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 #EXTINF:-1 group-title="AMERICAN",LiveNOW from FOX
 https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live_1080.m3u8
-#EXTINF:-1 group-title="AMERICAN",Newsmax
-https://nmxlive.akamaized.net/hls/live/529965/Live_1/1.m3u8
-#EXTINF:-1 group-title="AMERICAN",Bloomberg TV
-https://liveproduseast.global.ssl.fastly.net/us/Channel-USTV-AWS-virginia-2/Source-USTV-10000-1-slxdlg-BP-HD-4-86X4McEAF4SL_live.m3u8
-#EXTINF:-1 group-title="AMERICAN",Fox Weather
-https://247wlive.foxweather.com/stream/index_1280x720.m3u8
-#EXTINF:-1 group-title="AMERICAN",Scripps News
-https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live_1080.m3u8
-#EXTINF:-1 group-title="AMERICAN",Cheddar News
-https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
-#EXTINF:-1 group-title="NEW YORK",WNBC NBC New York
-https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/804eb827-7877-4e0d-893f-113f0f4c08cf/4.m3u8
-#EXTINF:-1 group-title="NEW YORK",WNYW FOX New York
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
+#EXTINF:-1 group-title="AMERICAN",ION Plus
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
+#EXTINF:-1 group-title="AMERICAN",NBC News NOW
+https://d1bl6tskrpq9ze.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_lgchannels-cdp-springserve/8a976895-2a97-4d38-af18-fda50030c45b/4.m3u8
+#EXTINF:-1 group-title="AMERICAN",Create (PBS)
+https://create.lls.pbs.org/index_1080p.m3u8
+#EXTINF:-1 group-title="AMERICAN",WORLD Channel (PBS)
+https://world.lls.pbs.org/index_1080p.m3u8
+#EXTINF:-1 group-title="NEW YORK",CBS News New York
+https://newyo9h67ea3.airspace-cdn.cbsivideo.com/live/manifest_7.m3u8
 #EXTINF:-1 group-title="NEW YORK",CBS News
 https://cbsnhls-i.akamaihd.net/hls/live/264710/cbsn_hlsprod_2/master_1800.m3u8
-#EXTINF:-1 group-title="NEW YORK",News 12 New York
-https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/fe205373-b48b-465b-bcca-e3eb0cac894b/1.m3u8
-#EXTINF:-1 group-title="NEW YORK",BX Inform
-https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/WIFI-2096k-1080p.m3u8?duration=0
-#EXTINF:-1 group-title="NEW YORK",BX Arts
-https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/WIFI-1896k-720p.m3u8?duration=0
-#EXTINF:-1 group-title="NEW YORK",White Plains Community Media
-https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8
+#EXTINF:-1 group-title="NEW YORK",WNYW FOX New York
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
+#EXTINF:-1 group-title="NEW YORK",WNBC NBC New York
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/804eb827-7877-4e0d-893f-113f0f4c08cf/4.m3u8
+#EXTINF:-1 group-title="NEW YORK",WNYT NBC Albany
+https://amg01942-amg01942c5-stirr-us-10184.playouts.now.amagi.tv/playlistR1080p.m3u8
+
+
